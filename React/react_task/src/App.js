@@ -20,6 +20,13 @@ import Styled_component from './Styled_component/Styled_component';
 import Props_drilling from './useContext/Props_drilling/Props_drilling';
 import Use_context from './useContext/Use_context';
 
+import Main_lazy from './Lazy_suspense/Main_lazy';
+import React_useCallback from './React_useCallback/React_useCallback';
+import React_memo from './React_Memo/React_memo';
+import UseReducer from './UseReducer/UseReducer';
+import UseRef from './useRef/UseRef';
+import UseRef1 from './useRef/UseRef1';
+
 function App() {
   return (
     <div>
@@ -69,7 +76,16 @@ function App() {
         //12} useContext / Props Drilling
         //<Props_drilling/>
         //<Use_context/>
-      }
+
+        //<Main_lazy/>
+        
+        //<React_useCallback/>
+        //<React_memo/>
+        //<UseRef/>
+        <UseRef1/>
+
+       //<UseReducer/>
+     }
 
         
       

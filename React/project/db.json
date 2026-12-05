@@ -44,6 +44,13 @@
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPW8bKXq0iZV2ozwonxNoiLzPrDn8rKJ_2BWxPmzWUPA&s=10",
       "price": "35000",
       "id": "dhXMogMHdu8"
+    },
+    {
+      "cate_id": "xPRT9N9NcLg",
+      "name": "Diploma In Digital Marketing",
+      "image": "https://www.itedge.in/images/index/digitalmarketing.png",
+      "price": "29000",
+      "id": "O8VK7kr9pLg"
     }
   ],
   "team": [
