@@ -53,7 +53,7 @@ export const myAction = (state, action) => {
 
 function UseReducer() {
 
-    const [state, dispatch] = useReducer(myAction, data)
+    const [	, dispatch] = useReducer(myAction, data)
 
     return (
         <div className='container mt-5'>
