@@ -1,23 +1,28 @@
 import React, { useEffect, useState } from 'react'
+import { useDispatch, useSelector } from 'react-redux';
 import { toast } from 'react-toastify';
+import { deleteProduct, getProduct, updateProduct } from '../../product_Slice';
 
 
 
 function Manage_product() {
 
+    const dispatch=useDispatch();
+    const {products}=useSelector((state)=>state.product);
     useEffect(() => {
-    
-    },[]);
+        dispatch(getProduct())
+    });
 
   
     const deletedata = async (id) => {
-    
+        dispatch(deleteProduct(id))
         toast.success('Product Deleted Success');
     }
 
 
     const editdata = async (id) => {
-     
+        const fileter_product=products.filter((value)=>{return value.id==id});
+        setFormValue(fileter_product[0])
     }
 
     const [formValue, setFormValue] = useState({
@@ -60,7 +65,7 @@ function Manage_product() {
     const submithandel = (e) => {
         e.preventDefault();
         if (validation()) {
-
+            dispatch(updateProduct(formValue));
             toast.success('Product Updated Success');
             return false;
         }
@@ -90,8 +95,8 @@ function Manage_product() {
                                 <tbody>
                                     
                                     {
-                                        /*
-                                        prod_arr.map((value) => {
+                                       
+                                        products.map((value) => {
                                             return (
                                                 <tr>
                                                     <td>{value.id}</td>
@@ -106,7 +111,7 @@ function Manage_product() {
                                             )
 
                                         })
-                                        */
+                                       
                                     }
                                 </tbody>
                             </table>
@@ -126,13 +131,7 @@ function Manage_product() {
                                                 <div className="col-12 col-xl-12">
                                                     <div className='panel'>
                                                         <form action="" onSubmit={submithandel}>
-                                                            <div className="mb-3 mt-3">
-                                                                <label htmlFor="email">Choose Category:</label>
-                                                                <select type="name" onChange={changeHandel} className="form-control" name="cate_id">
-                                                                    
-
-                                                                </select>
-                                                            </div>
+                                                           
                                                             <div className="mb-3 mt-3">
                                                                 <label htmlFor="email">Product Name:</label>
                                                                 <input type="text" value={formValue.name} onChange={changeHandel} className="form-control" id="name" placeholder="Enter name" name="name" />
@@ -150,7 +149,7 @@ function Manage_product() {
                                                                 <input type="url" value={formValue.image} onChange={changeHandel} className="form-control" id="pwd" placeholder="Enter image URL" name="image" />
                                                             </div>
 
-                                                            <button type="submit" className="btn btn-primary">Submit</button>
+                                                            <button type="submit" className="btn btn-primary" data-bs-dismiss="modal">Submit</button>
                                                         </form>
                                                     </div>
 

@@ -1,14 +1,16 @@
 import React, { useEffect, useState } from 'react'
-import { useDispatch } from 'react-redux';
+import { useDispatch, useSelector } from 'react-redux';
 import { toast } from 'react-toastify';
 import { insertProduct } from '../../product_Slice';
+import { getCategory } from '../../category_Slice';
 
 function Add_product() {
 
     const dispatch=useDispatch();
+    const {categories}=useSelector((state)=>state.category);
 
     useEffect(() => {
-     
+        dispatch(getCategory())
     });
 
  
@@ -74,7 +76,13 @@ function Add_product() {
                                 <div className="mb-3 mt-3">
                                     <label htmlFor="email">Choose Category:</label>
                                     <select type="name" onChange={changeHandel} className="form-control" name="cate_id">
-                                    
+                                        {
+                                            categories.map((value)=>{
+                                                return(
+                                                    <option value={value.id}>{value.name}</option>
+                                                )
+                                            })
+                                        }
 
                                     </select>
                                 </div>

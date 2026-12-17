@@ -1,14 +1,15 @@
 import React, { useEffect, useState } from 'react'
-import { useDispatch } from 'react-redux';
+import { useDispatch, useSelector } from 'react-redux';
 import { toast } from 'react-toastify';
-import { deleteCategory } from '../../category_Slice';
+import { deleteCategory, getCategory, updateCategory } from '../../category_Slice';
 
 function Manage_category() {
 
-    const dispach=useDispatch();
+    const dispach = useDispatch();
+    const { categories } = useSelector((state) => state.category)
     useEffect(() => {
-       
-    },[]);
+        dispach(getCategory());
+    });
 
     
     const deletedata = async (id) => {
@@ -18,7 +19,8 @@ function Manage_category() {
 
 
     const editdata = async (id) => {
-      
+        const filter_data=categories.filter((value)=> { return value.id==id })
+        setFormValue(filter_data[0])
     }
 
     const [formValue, setFormValue] = useState({
@@ -49,7 +51,7 @@ function Manage_category() {
     const submithandel = (e) => {
         e.preventDefault();
         if (validation()) {
-            
+            dispach(updateCategory(formValue))
             toast.success('Category Updated Success');
             return false;
         }
@@ -75,18 +77,10 @@ function Manage_category() {
                                 </thead>
                                 <tbody>
 
-                                    {
-                                    /*loading && (
-                                        <div className="spinner">
-                                            Loading...
-                                        </div>
-                                    )
-                                    */}
 
                                     {
 
-                                       /*     
-                                        !loading && cate_arr.map((value) => {
+                                        categories.map((value) => {
                                             return (
                                                 <tr>
                                                     <td>{value.id}</td>
@@ -98,7 +92,7 @@ function Manage_category() {
                                             )
 
                                         })
-                                            */
+
                                     }
                                 </tbody>
                             </table>

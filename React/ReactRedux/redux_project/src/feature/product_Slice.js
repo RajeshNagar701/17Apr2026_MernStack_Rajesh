@@ -34,7 +34,14 @@ export const product_Slice = createSlice({
   },
   reducers: {
     
+  },
+  extraReducers:(builder)=>{
+    builder
+      .addCase(getProduct.fulfilled,(state,action)=>{
+        state.products=action.payload
+      })
   }
+
 })
 
 export default product_Slice.reducer

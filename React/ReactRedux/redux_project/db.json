@@ -1,13 +1,8 @@
 {
   "category": [
     {
-      "id": "1",
-      "name": "Big Pizza",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStU2cPTGS16xFrrzMvAodxLizI1fn__FRO633e0PJUBUUQdBsBkKcHX6loMOzuQ8ZKbfeZZATex8tWwpyWBKqbsAyWZ2DTFd-cMRocxozN&s=10"
-    },
-    {
       "id": "2",
-      "name": "Veg Burgur",
+      "name": "Veg Burgurs",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7SFB_M250yF0j4F05G_LLlTIYtJaZAIt6UTzZrYgcKg&s=10"
     },
     {
@@ -23,26 +18,8 @@
   ],
   "product": [
     {
-      "id": "1",
-      "cate_id": 1,
-      "name": "Margreeta Pizza",
-      "price": "799",
-      "description": "Mix 7 Margreeta Pizza",
-      "status": "OutStock",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStU2cPTGS16xFrrzMvAodxLizI1fn__FRO633e0PJUBUUQdBsBkKcHX6loMOzuQ8ZKbfeZZATex8tWwpyWBKqbsAyWZ2DTFd-cMRocxozN&s=10"
-    },
-    {
-      "id": "3",
-      "cate_id": 2,
-      "name": "Veg Burgur",
-      "price": "199",
-      "description": "Mix Veg Burgur",
-      "status": "InStock",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7SFB_M250yF0j4F05G_LLlTIYtJaZAIt6UTzZrYgcKg&s=10"
-    },
-    {
       "cate_id": "gO7miOyGRQg",
-      "name": "Veg Sanwitch",
+      "name": "Veg Sandwitch",
       "price": "200",
       "description": "All mix vegetable sandwich",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW277CVU7X0-xLBffbdmlCnDWc8avtqOETmQ8RzP2mO0u-rTAo2A-2lCdWxljVe_h2WU6F0T7VfFpirHVeu4uz5TMTtK9yOZZcqXgJeuid&s=10",
@@ -59,13 +36,22 @@
       "status": "InStock"
     },
     {
-      "name": "Veg Sanwitch",
-      "price": "200",
+      "name": "Veg Sandwitch",
+      "price": "399",
       "description": "Mix Vegetable Sandwich",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU0qW-du_nnt3YB_im8wYv79kJRSO2LqYw_1L3FCvAoQ&s=10",
       "id": "QeB7b-a8UI4",
       "status": "InStock",
       "cate_id": "gO7miOyGRQg"
+    },
+    {
+      "cate_id": "gO7miOyGRQg",
+      "name": "Veg Sanwitch",
+      "price": "259",
+      "description": "Veg Sanwitch",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKAnA1H9PmSpnpc9ZxCx-TXCTuYYHFeqdcpQnWN5M96OWoMusGKOTr30EFNNEAK27u1tp9I0wsI-T8DnUEfEPryecU_yMsmEmWXWl9UfQ&s=10",
+      "id": "faK0iZQMKYo",
+      "status": "InStock"
     }
   ],
   "user": [
